@@ -11,7 +11,6 @@ Join Zoom Meeting: https://zoom.us/j/92958205206
 Meeting ID: 929 5820 5206
 
 **Common sense**
-
 本群言论自由，话题不限，语种不限。但需遵守最起码的社交礼仪，污言秽语0容忍，不尊重老师和群友的任何人，警告一次后未改正者，立即移除群聊。
 参加zoom meeting时，请用英文交流，因为该课程全程英文授课，如果有语言障碍，可在微信群中用中文提问。
 
@@ -54,24 +53,31 @@ https://www.oreilly.com/library/view/python-for-data/9781449323592/
 教学视频我整理之后上传在youtube（海外） 和b站（海外和国内均可）上，方便大家不用下载重复观看。（未完待续）
 
 Python学习系列视频网址：
-Python学习系列｜我为什么要学python？
-a.YouTube (海外): python学习系列｜我为什么要学python?
-b.Bilibili (中国):  https://www.bilibili.com/video/BV1cp4y1S7ej
-Python学习系列｜Covid-19 Data mining｜以新冠为例进行数据挖掘
-a.YouTube (海外): Python学习系列｜Covid-19 Data mining｜以新冠为例进行数据挖掘
-b.Bilibili (中国):  https://www.bilibili.com/video/BV1ST4y1J7Gc
-Python学习系列｜Deep Learning Antibiotics｜以抗生素的研发为例展示python的强大功能
-a.YouTube (海外): Python学习系列｜Deep Learning Antibiotics｜以抗生素的研发为例展示python的强大功能
-b.Bilibili (中国): https://www.bilibili.com/video/BV13K411H72P
-Python学习系列｜AI cures for Covid-19 (1/2)｜通过python寻找新冠的治疗方法(上)
-a.YouTube (海外): Python学习系列｜AI cures for Covid-19 (1/2)｜通过python寻找新冠的治疗方法(上)
-b.Bilibili (中国):  https://www.bilibili.com/video/bv1Xi4y1G7CH
-Python学习系列｜AI cures for Covid-19 (2/2)｜通过python寻找新冠的治疗方法(下)
-a.YouTube (海外): Python学习系列｜AI cures for Covid-19 (2/2)｜通过python寻找新冠的治疗方法(下)
-b.Bilibili (中国):  https://www.bilibili.com/video/BV1Bk4y1q7cb
-Python学习系列｜Introduction to Github and demo｜Github介绍与演示
-a. YouTube (海外): Python学习系列｜Introduction to Github and demo｜Github介绍与演示
-b. Bilibili (中国):  https://www.bilibili.com/video/bv1wi4y137np
+
+1. Python学习系列｜我为什么要学python？
+    a.YouTube (海外): python学习系列｜我为什么要学python?
+    b.Bilibili (中国):  https://www.bilibili.com/video/BV1cp4y1S7ej
+
+2. Python学习系列｜Covid-19 Data mining｜以新冠为例进行数据挖掘
+    a.YouTube (海外): Python学习系列｜Covid-19 Data mining｜以新冠为例进行数据挖掘
+    b.Bilibili (中国):  https://www.bilibili.com/video/BV1ST4y1J7Gc
+
+3. Python学习系列｜Deep Learning Antibiotics｜以抗生素的研发为例展示python的强大功能
+    a.YouTube (海外): Python学习系列｜Deep Learning Antibiotics｜以抗生素的研发为例展示python的强大功能
+    b.Bilibili (中国): https://www.bilibili.com/video/BV13K411H72P
+
+4. Python学习系列｜AI cures for Covid-19 (1/2)｜通过python寻找新冠的治疗方法(上)
+    a.YouTube (海外): Python学习系列｜AI cures for Covid-19 (1/2)｜通过python寻找新冠的治疗方法(上)
+    b.Bilibili (中国):  https://www.bilibili.com/video/bv1Xi4y1G7CH
+
+5. Python学习系列｜AI cures for Covid-19 (2/2)｜通过python寻找新冠的治疗方法(下)
+    a.YouTube (海外): Python学习系列｜AI cures for Covid-19 (2/2)｜通过python寻找新冠的治疗方法(下)
+    b.Bilibili (中国):  https://www.bilibili.com/video/BV1Bk4y1q7cb
+
+6. Python学习系列｜Introduction to Github and demo｜Github介绍与演示
+    a. YouTube (海外): Python学习系列｜Introduction to Github and demo｜Github介绍与演示
+    b. Bilibili (中国):  https://www.bilibili.com/video/bv1wi4y137np
+
 TBC…
 ======================================================================
 有两个游戏可以帮助入门：
