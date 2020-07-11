@@ -54,31 +54,6 @@ https://www.oreilly.com/library/view/python-for-data/9781449323592/
 
 Python学习系列视频网址：
 
-1. Python学习系列｜我为什么要学python？
-    a.YouTube (海外): 
-    b.Bilibili (中国):  https://www.bilibili.com/video/BV1cp4y1S7ej
-
-2. Python学习系列｜Covid-19 Data mining｜以新冠为例进行数据挖掘
-    a.YouTube (海外): Python学习系列｜Covid-19 Data mining｜以新冠为例进行数据挖掘
-    b.Bilibili (中国):  https://www.bilibili.com/video/BV1ST4y1J7Gc
-
-3. Python学习系列｜Deep Learning Antibiotics｜以抗生素的研发为例展示python的强大功能
-    a.YouTube (海外): Python学习系列｜Deep Learning Antibiotics｜以抗生素的研发为例展示python的强大功能
-    b.Bilibili (中国): https://www.bilibili.com/video/BV13K411H72P
-
-4. Python学习系列｜AI cures for Covid-19 (1/2)｜通过python寻找新冠的治疗方法(上)
-    a.YouTube (海外): Python学习系列｜AI cures for Covid-19 (1/2)｜通过python寻找新冠的治疗方法(上)
-    b.Bilibili (中国):  https://www.bilibili.com/video/bv1Xi4y1G7CH
-
-5. Python学习系列｜AI cures for Covid-19 (2/2)｜通过python寻找新冠的治疗方法(下)
-    a.YouTube (海外): Python学习系列｜AI cures for Covid-19 (2/2)｜通过python寻找新冠的治疗方法(下)
-    b.Bilibili (中国):  https://www.bilibili.com/video/BV1Bk4y1q7cb
-
-6. Python学习系列｜Introduction to Github and demo｜Github介绍与演示
-    a. YouTube (海外): Python学习系列｜Introduction to Github and demo｜Github介绍与演示
-    b. Bilibili (中国):  https://www.bilibili.com/video/bv1wi4y137np
-
-
 1.Python学习系列｜我为什么要学python？
 
 a.YouTube (海外): https://www.youtube.com/watch?v=a6gqBpQ6K10
@@ -116,12 +91,15 @@ a.YouTube (海外): https://youtu.be/2oFRNZkRyUU
 b.Bilibili (中国):  https://www.bilibili.com/video/bv1wi4y137np
 
 
-
 TBC…
 ======================================================================
+
 有两个游戏可以帮助入门：
+
 这个比较偏游戏，比较容易：https://codecombat.com/
+
 这个比较偏python/编程，有点难：https://checkio.org/
+
 ======================================================================
 群里一些有用的讨论和tips：
 
