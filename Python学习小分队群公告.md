@@ -21,6 +21,7 @@ Common sense
 ======================================================================
 
 下载安装软件、资料库等link，下载安装软件等请先自学：
+
 Anaconda download/下载地址: 
 https://www.anaconda.com/products/individual
 
