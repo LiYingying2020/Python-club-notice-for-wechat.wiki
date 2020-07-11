@@ -20,6 +20,8 @@ Meeting ID: 929 5820 5206
 
 ======================================================================
 
+***
+
 下载安装软件、资料库等link，下载安装软件等请先自学：
 
 Anaconda download/下载地址: 
@@ -49,6 +51,8 @@ Python for Data Analysis
 https://www.oreilly.com/library/view/python-for-data/9781449323592/ 
 
 ======================================================================
+
+***
 
 教学视频我整理之后上传在youtube（海外） 和b站（海外和国内均可）上，方便大家不用下载重复观看。（未完待续）
 
@@ -94,6 +98,8 @@ b.Bilibili (中国):  https://www.bilibili.com/video/bv1wi4y137np
 TBC…
 ======================================================================
 
+***
+
 有两个游戏可以帮助入门：
 
 这个比较偏游戏，比较容易：https://codecombat.com/
@@ -101,6 +107,9 @@ TBC…
 这个比较偏python/编程，有点难：https://checkio.org/
 
 ======================================================================
+
+***
+
 群里一些有用的讨论和tips：
 
 * jing：Notepad++，Pycharm is another IDE that is free and more fully featured, but maybe less simple as Notepad++
