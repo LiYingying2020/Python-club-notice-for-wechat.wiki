@@ -4,19 +4,19 @@ Welcome to the Python-club-notice-for-WeChat wiki!
 
 本群为学习python而建，自由加入和退出，入群请首先参看群公告，关键资料和信息都会在该文档中保存。材料主要源自曼彻斯特大学 Manchester Institute of Biotechnology (MIB) Dr. James Engleback个人准备的资料和在MIB内部的python club。已经取得授权，请放心使用～
 
-目前python club还在进行中，每周五中午十二点到一点（英国时间）之间在zoom上上课，对大家开放，全英文授课，上课的zoom链接: https://zoom.us/j/92958205206
+目前python club还在进行中，每周五中午十二点到一点（英国时间）之间在zoom上上课，对大家开放，全英文授课，**上课的zoom链接**: https://zoom.us/j/92958205206
 
 Time: 12:00 PM London Every week on Fri, 
 Join Zoom Meeting: https://zoom.us/j/92958205206
 Meeting ID: 929 5820 5206
 
-Common sense
+**Common sense**
 本群言论自由，话题不限，语种不限。但需遵守最起码的社交礼仪，污言秽语0容忍，不尊重老师和群友的任何人，警告一次后未改正者，立即移除群聊。
 参加zoom meeting时，请用英文交流，因为该课程全程英文授课，如果有语言障碍，可在微信群中用中文提问。
 
 到目前为止被移出群聊的行为：
-参加zoom meeting时使用既侮辱自己也侮辱别人的名字。
-参加zoom meeting时经提醒后依然使用中文。
+1. 参加zoom meeting时使用既侮辱自己也侮辱别人的名字。
+2. 参加zoom meeting时经提醒后依然使用中文。
 
 ======================================================================
 
