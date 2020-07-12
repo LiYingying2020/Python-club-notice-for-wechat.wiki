@@ -1,6 +1,9 @@
 Welcome to the Python-club-notice-for-WeChat wiki!
 
+**（请认真阅读该公告，公告中出现过的问题，原则上不再单独回答）**
+
 欢迎加入python 学习小分队～ 
+
 
 本群为学习python而建，自由加入和退出，入群请首先参看群公告，关键资料和信息都会在该文档中保存。材料主要源自曼彻斯特大学 Manchester Institute of Biotechnology (MIB) Dr. James Engleback个人准备的资料和在MIB内部的python club。已经取得授权，请放心使用～
 
