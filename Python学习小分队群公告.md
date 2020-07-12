@@ -22,38 +22,6 @@ Meeting ID: 929 5820 5206
 
 ***
 
-下载安装软件、资料库等link，下载安装软件等请先自学：
-
-Anaconda download/下载地址: 
-https://www.anaconda.com/products/individual
-
-Anaconda installation guide:
-https://www.youtube.com/watch?v=YJC6ldI3hWk&t=599s
-
-UOMMIB GitHub: （James整理的所有上课相关的笔记，非常有用，请认真查阅）
-https://github.com/UoMMIB/Python-Club/blob/master/Tutorials/uv-vis-data.ipynb
-
-GitHub account register/注册：
-https://docs.google.com/forms/d/e/1FAIpQLSdsW4DLOOw2jHdMEt2AjIDRkriFTgL4-bG1p_9RIdtfXnPMng/viewform
-
-Python官方学习介绍：
-https://www.learnpython.org/
-
-关于 regular expression的两个网站：
-https://regexr.com/
-https://regex101.com/
-
-The complete RegEx Cheat Sheet：
-https://cheatography.com/doublehelix/cheat-sheets/the-complete-regex/
-
-数据处理/Data Analysis推荐读物：（需要一些python语言基础）
-Python for Data Analysis
-https://www.oreilly.com/library/view/python-for-data/9781449323592/ 
-
-======================================================================
-
-***
-
 教学视频我整理之后上传在youtube（海外） 和b站（海外和国内均可）上，方便大家不用下载重复观看。（未完待续）
 
 Python学习系列视频网址：
@@ -101,6 +69,39 @@ b.Bilibili (中国):  https://www.bilibili.com/video/bv1wi4y137np
 
 
     TBC…
+======================================================================
+
+***
+
+下载安装软件、资料库等link，下载安装软件等请先自学：
+
+Anaconda download/下载地址: 
+https://www.anaconda.com/products/individual
+
+Anaconda installation guide:
+https://www.youtube.com/watch?v=YJC6ldI3hWk&t=599s
+
+UOMMIB GitHub: （James整理的所有上课相关的笔记，非常有用，请认真查阅）
+https://github.com/UoMMIB/Python-Club/blob/master/Tutorials/uv-vis-data.ipynb
+
+GitHub account register/注册：
+https://docs.google.com/forms/d/e/1FAIpQLSdsW4DLOOw2jHdMEt2AjIDRkriFTgL4-bG1p_9RIdtfXnPMng/viewform
+
+Python官方学习介绍：
+https://www.learnpython.org/
+
+关于 regular expression的两个网站：
+https://regexr.com/
+https://regex101.com/
+
+The complete RegEx Cheat Sheet：
+https://cheatography.com/doublehelix/cheat-sheets/the-complete-regex/
+
+数据处理/Data Analysis推荐读物：（需要一些python语言基础）
+Python for Data Analysis
+https://www.oreilly.com/library/view/python-for-data/9781449323592/ 
+
+
 ======================================================================
 
 ***
