@@ -73,6 +73,13 @@ a.YouTube (海外): https://youtu.be/2oFRNZkRyUU
 b.Bilibili (中国):  https://www.bilibili.com/video/bv1wi4y137np
 
 
+7.Python学习系列｜Python Club-Back To Basics1
+
+a.YouTube (海外): https://www.youtube.com/watch?v=pc7-a1KjXYc
+
+b.Bilibili (中国):  https://www.bilibili.com/video/BV1Y54y1S7Y4
+
+
     TBC…
 ======================================================================
 
