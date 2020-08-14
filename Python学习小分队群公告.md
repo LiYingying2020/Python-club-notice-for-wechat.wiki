@@ -80,6 +80,28 @@ a.YouTube (海外): https://www.youtube.com/watch?v=pc7-a1KjXYc
 b.Bilibili (中国):  https://www.bilibili.com/video/BV1Y54y1S7Y4
 
 
+8.Python学习系列｜Python Club-Back To Basics2
+a.YouTube (海外): https://www.youtube.com/watch?v=LbrsZ-9B1v8
+b.Bilibili (中国):  https://www.bilibili.com/video/BV1hA411Y795
+
+9.Python学习系列｜DNA working-Bio python pandas-1
+a.YouTube (海外): https://www.youtube.com/watch?v=pc7-a1KjXYc
+b.Bilibili (中国):  https://www.bilibili.com/video/BV1rk4y1m7dA	
+
+10.Python学习系列｜Python Club-Back To Basics3
+a.YouTube (海外): https://www.youtube.com/watch?v=6x5FLJXjWqg&feature=youtu.be
+b.Bilibili (中国):  https://www.bilibili.com/video/BV17V411z7KN 
+
+11.Python学习系列｜Python Club-Back To Basics4
+a.YouTube (海外): https://www.youtube.com/watch?v=3mwwLoObsxk
+b.Bilibili (中国): https://www.bilibili.com/video/BV1zZ4y1M7Mn 
+
+
+12.Python学习系列｜Python Club-Back To Basics5
+a.YouTube (海外): https://www.youtube.com/watch?v=JFHiuZvzfy0
+b.Bilibili (中国): https://www.bilibili.com/video/BV1CT4y157Gt
+
+
     TBC…
 ======================================================================
 
